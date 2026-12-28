@@ -17,11 +17,11 @@
 
 * **شاشة تسجيل الدخول (Login Screen):**
 
-[./Screen%20Libary%20Login%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/Screen%20Libary%20Login%20Screen.png)]
 
 * **القائمة الرئيسية للنظام (Main Menu Screen):**
 
-[./Main%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/Main%20Screen.png)]
 
 ---
 
@@ -39,11 +39,11 @@
 
 * **شاشة إدارة المستخدمين:**
 
-[./User%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/User%20Screen.png)]
 
 * **عرض قائمة المستخدمين:**
 
-[./List%20User%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/List%20User%20Screen.png)]
 
 ---
 
@@ -54,11 +54,11 @@
 
 * **شاشة إدارة المخزون:**
 
-[./Inventory%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/Inventory%20Screen.png)]
 
 * **عرض قائمة الأصناف في المخزون:**
 
-[./Inventory%20List%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/Inventory%20List%20Screen.png)]
 
 ---
 
@@ -68,7 +68,7 @@
 
 * **شاشة المؤلف:**
 
-[./Auther%20Screen.png]
+![(https://raw.githubusercontent.com/Mohammed-H-B-Dev/screenshot-All-Project/refs/heads/main/Libary%20project/Auther%20Screen.png)]
 
 ---
 
